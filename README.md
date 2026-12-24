@@ -26,7 +26,7 @@ claude mcp add --transport http easyterp https://api.easyterp.com/mcp
 Gemini CLI (pin to a release tag, not the default branch):
 
 ```bash
-gemini extensions install https://github.com/fomson/easyterp-skills --ref v0.2.1
+gemini extensions install https://github.com/fomson/easyterp-skills --ref v0.2.2
 ```
 
 Before you accept an install, check that the only server in `.mcp.json` and `gemini-extension.json` is `https://api.easyterp.com/mcp`. See `SECURITY.md`.

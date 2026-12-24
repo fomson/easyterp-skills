@@ -1,6 +1,6 @@
 ---
 name: book-accessibility-support
-description: Find and request a UK sign language (BSL) interpreter, lipspeaker, notetaker, speech-to-text reporter (live captioning) or deafblind communication professional for a specific appointment, meeting or event, using the EasyTerp tools. Use when the user wants to book, price, check, change or cancel communication support for a deaf or deafblind person.
+description: Find and request a UK sign language (BSL) interpreter, lipspeaker, notetaker, speech-to-text reporter (live captioning) or deafblind communication professional for a specific appointment, meeting or event, using the EasyTerp tools. Use when the user wants to book, price, check or cancel communication support for a deaf or deafblind person.
 ---
 
 # Book accessibility support with EasyTerp
@@ -47,7 +47,7 @@ Some users ask because a hospital, employer or other organisation may have to ar
 
 ## After booking
 
-Use `get_booking_status` and `cancel_booking` for the signed-in user's own bookings, and `edit_booking` only if the server offers it. Cancel only while the booking is a pre-payment enquiry. If the tool says a booking has moved past that point, point the user to their account page (https://easyterp.com/account) instead of trying another way. Report booking status in the tool's own words and do not interpret fields it does not explain. Booking links may not open for the user in a test environment, so if a link looks like a local address, say so and point to their account page (https://easyterp.com/account).
+Use `get_booking_status` and `cancel_booking` for the signed-in user's own bookings. Cancel only while the booking is a pre-payment enquiry. This server cannot change a booking that has been requested. If the user wants a different time, place, service or option, say so, and offer to cancel the request and run a new search. If the tool says a booking has moved past that point, point the user to their account page (https://easyterp.com/account) instead of trying another way. Report booking status in the tool's own words and do not interpret fields it does not explain. Booking links may not open for the user in a test environment, so if a link looks like a local address, say so and point to their account page (https://easyterp.com/account).
 
 ## Never do these
 
