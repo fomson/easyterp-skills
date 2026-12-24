@@ -17,7 +17,12 @@ How a booking works: a search saves a draft enquiry on the signed-in account. Re
 
 ## Install
 
-Claude Code: copy the skill folder into `~/.claude/skills/` and add the server:
+Claude (claude.ai, the desktop app and Claude Code): add this repo as a plugin marketplace, then install the `easyterp` plugin. It bundles the skill and the EasyTerp MCP server.
+
+- claude.ai: Plugins, Add, Add marketplace, enter `fomson/easyterp-skills`, then add the `easyterp` plugin.
+- Claude Code: `claude plugin marketplace add fomson/easyterp-skills`, then `claude plugin install easyterp@easyterp-skills`.
+
+Or install the skill alone: copy the skill folder into `~/.claude/skills/` and add the server:
 
 ```bash
 claude mcp add --transport http easyterp https://api.easyterp.com/mcp

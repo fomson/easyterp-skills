@@ -1,0 +1,15 @@
+{
+  "name": "easyterp-skills",
+  "description": "EasyTerp: find and request UK sign language and communication support through your assistant.",
+  "owner": {
+    "name": "Fomson Limited",
+    "email": "hello@easyterp.com"
+  },
+  "plugins": [
+    {
+      "name": "easyterp",
+      "source": "./",
+      "description": "Find and request UK sign language (BSL) interpreters, lipspeakers, notetakers, speech-to-text reporters and deafblind communication professionals. A person confirms the price and the customer pays later on a secure link."
+    }
+  ]
+}
