@@ -1,0 +1,8 @@
+# Every change needs the owner's review. These files decide what an assistant
+# connects to and what it is told to do, so they are the highest-impact paths.
+*                                   @fomson
+.mcp.json                           @fomson
+gemini-extension.json               @fomson
+.claude-plugin/plugin.json          @fomson
+skills/                             @fomson
+GEMINI.md                           @fomson
