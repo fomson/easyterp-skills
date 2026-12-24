@@ -31,13 +31,16 @@ claude mcp add --transport http easyterp https://api.easyterp.com/mcp
 Gemini CLI (pin to a release tag, not the default branch):
 
 ```bash
-gemini extensions install https://github.com/fomson/easyterp-skills --ref v0.2.4
+gemini extensions install https://github.com/fomson/easyterp-skills --ref v0.2.5
 ```
 
 Before you accept an install, check that the only server in `.mcp.json` and `gemini-extension.json` is `https://api.easyterp.com/mcp`. See `SECURITY.md`.
 
 Any other client that supports MCP over Streamable HTTP can add `https://api.easyterp.com/mcp` directly. Signing in is your client's connect step: you confirm a one-time code sent to your email.
 
+### Claude marketplace and ChatGPT
+- Claude: this repo is its own plugin marketplace. Use the commands above. The plugin is not listed in Anthropic's directory.
+- ChatGPT: a ChatGPT plugin package for EasyTerp is pending. It is not published, so it cannot be installed from ChatGPT today. Until it is approved, ChatGPT users can connect `https://api.easyterp.com/mcp` as a custom MCP connector if their plan allows it.
 ## Notes
 
 - The skill defers to the server's `get_started` and `get_booking_requirements` tools for the flow and allowed values, so it does not copy them.
