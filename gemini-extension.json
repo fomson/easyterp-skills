@@ -1,11 +1,12 @@
 {
   "name": "easyterp-skills",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "Find and request UK sign language (BSL) interpreters and other communication support professionals.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "easyterp": {
-      "httpUrl": "https://api.easyterp.com/mcp"
+      "type": "http",
+      "url": "https://api.easyterp.com/mcp"
     }
   }
 }
